@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track Competitor Prices on Shopify &amp; WooCommerce — Product Data Extractor</title>
+<meta name="description" content="Free Chrome extension to track competitor prices and stock on Shopify, WooCommerce, BigCommerce and other stores. Price-drop alerts, price history, compare with your own price, CSV export. No account.">
+<link rel="canonical" href="https://vuducthienpro.github.io/price-tracker/">
+<link rel="icon" href="../img/icon-128.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Product Data Extractor — Competitor Price & Stock Tracker","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://chromewebstore.google.com/detail/mdfbpoppmnligioienpnndhegpdnmlep","author":{"@type":"Person","name":"Vu Duc Thien"}}
+</script>
+<style>
+  :root { --bg:#fff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb; --card:#f9fafb; --accent:#4f46e5; --accent-fg:#fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --fg:#f3f4f6; --muted:#9ca3af; --line:#272b33; --card:#171a21; --accent:#818cf8; --accent-fg:#0f1115; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.65; }
+  main { max-width:760px; margin:0 auto; padding:56px 20px 72px; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 12px; }
+  h2 { font-size:1.2rem; margin:44px 0 12px; }
+  p { margin:0 0 14px; }
+  .lead { font-size:1.15rem; color:var(--muted); }
+  a { color:var(--accent); }
+  .btn { display:inline-block; padding:12px 22px; border-radius:8px; background:var(--accent); color:var(--accent-fg); text-decoration:none; font-weight:600; }
+  img { max-width:100%; height:auto; border-radius:10px; border:1px solid var(--line); display:block; margin:18px 0; }
+  .grid { display:grid; gap:12px; padding:0; margin:0; list-style:none; }
+  .grid li { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .grid strong { display:block; margin-bottom:2px; }
+  ol li { margin-bottom:8px; }
+  details { border-bottom:1px solid var(--line); padding:12px 0; }
+  summary { cursor:pointer; font-weight:600; }
+  footer { margin-top:56px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Track competitor prices and stock on any online store</h1>
+  <p class="lead">A free Chrome extension that reads a product's price and stock in one click, then watches it for you and alerts you when it changes. Works on Shopify, WooCommerce, BigCommerce and most other stores. No account.</p>
+  <p><a class="btn" href="https://chromewebstore.google.com/detail/mdfbpoppmnligioienpnndhegpdnmlep">Add to Chrome</a></p>
+  <img src="../img/screenshot-1-popup.png" alt="Extension popup showing a product's price, stock status and variants" loading="lazy">
+
+  <h2>How to track a competitor's price in 3 steps</h2>
+  <ol>
+    <li>Open your competitor's product page and click the extension icon. You see the name, price, sale price, stock and variants straight away.</li>
+    <li>Press <strong>Watch price &amp; stock changes</strong>. Chrome asks permission for that one store only.</li>
+    <li>The extension re-checks in the background on the schedule you choose and notifies you when the price moves or the item sells out.</li>
+  </ol>
+  <p>Have a list of competitor links? Use <strong>Add many links</strong> on the dashboard to paste up to 50 at once.</p>
+
+  <h2>What you get</h2>
+  <ul class="grid">
+    <li><strong>Price-drop and stock alerts</strong>Chrome notifications for price changes, sold-out and back-in-stock.</li>
+    <li><strong>Target price</strong>Set a price per product and get one alert the moment it is reached.</li>
+    <li><strong>Compare with your own price</strong>Enter your price and see how much cheaper or pricier each competitor is.</li>
+    <li><strong>Price history</strong>A chart per product, plus the lowest and highest price seen.</li>
+    <li><strong>CSV export</strong>Everything you track, including your price and the gap, ready for a spreadsheet.</li>
+    <li><strong>Private by design</strong>No account and no server. Your data stays in your browser, and site access is requested per store.</li>
+  </ul>
+  <img src="../img/screenshot-2-dashboard.png" alt="Dashboard listing tracked products with price history" loading="lazy">
+
+  <h2>Questions</h2>
+  <details><summary>Which stores does it work on?</summary>
+    <p>Any store that publishes standard product data (Schema.org, Open Graph), which covers Shopify, WooCommerce, BigCommerce and many others. If a theme publishes nothing, it falls back to the price shown on the page. It works on a product's own page, not on category, search or cart pages.</p></details>
+  <details><summary>Does it check while my browser is closed?</summary>
+    <p>No. Checks run inside Chrome, so Chrome needs to be running. Checks that run when your computer is off would need a server, which this extension deliberately does not use.</p></details>
+  <details><summary>Is my data sent anywhere?</summary>
+    <p>No. Tracked products and history are stored in your browser. The only optional exception is the AI reading feature, which uses your own Anthropic key and is off by default. Read the <a href="../product-data-extractor-privacy/privacy-policy.html">privacy policy</a>.</p></details>
+  <details><summary>Is it free?</summary>
+    <p>Yes, the extension is free to install and use.</p></details>
+  <details><summary>A store won't read. What can I do?</summary>
+    <p>Use the <strong>Report this page</strong> button in the popup, or email <a href="mailto:vuducthienpro@gmail.com">vuducthienpro@gmail.com</a>.</p></details>
+
+  <p style="margin-top:32px"><a class="btn" href="https://chromewebstore.google.com/detail/mdfbpoppmnligioienpnndhegpdnmlep">Add to Chrome</a></p>
+
+  <footer>Built by <a href="../">Vu Duc Thien</a>, a freelance developer. <a href="mailto:vuducthienpro@gmail.com">Need a custom extension or data tool?</a></footer>
+</main>
+</body>
+</html>
