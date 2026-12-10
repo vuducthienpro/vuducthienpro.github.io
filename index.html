@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vu Duc Thien — Freelance Developer</title>
+<meta name="description" content="Freelance developer building Chrome extensions, data extraction tools and web apps. See a live product on the Chrome Web Store and get in touch by email.">
+<link rel="icon" href="img/icon-128.png">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #111827; --muted: #4b5563; --line: #e5e7eb;
+    --card: #f9fafb; --accent: #4f46e5; --accent-fg: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1115; --fg: #f3f4f6; --muted: #9ca3af; --line: #272b33;
+      --card: #171a21; --accent: #818cf8; --accent-fg: #0f1115;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 20px 72px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 1.15rem; margin: 48px 0 12px; }
+  p { margin: 0 0 14px; }
+  .lead { font-size: 1.15rem; color: var(--muted); }
+  a { color: var(--accent); }
+  .btn {
+    display: inline-block; padding: 10px 18px; border-radius: 8px;
+    background: var(--accent); color: var(--accent-fg); text-decoration: none; font-weight: 600;
+  }
+  .btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--line); }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px; }
+  ul.services { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  ul.services li { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  ul.services strong { display: block; margin-bottom: 2px; }
+  .project { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+  .project img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); display: block; margin: 14px 0; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+  .tags li { font-size: .85rem; padding: 2px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Vu Duc Thien</h1>
+  <p class="lead">Freelance developer. I build Chrome extensions, data-extraction tools and web apps, and I ship them to real users.</p>
+  <div class="row">
+    <a class="btn" href="mailto:vuducthienpro@gmail.com?subject=Project%20inquiry">Email me about your project</a>
+    <a class="btn ghost" href="https://chromewebstore.google.com/detail/mdfbpoppmnligioienpnndhegpdnmlep">See a live product</a>
+  </div>
+
+  <h2>What I build</h2>
+  <ul class="services">
+    <li><strong>Chrome extensions</strong>Manifest V3 extensions from idea to Chrome Web Store listing, including permissions, privacy policy and review.</li>
+    <li><strong>Data extraction &amp; automation</strong>Tools that read structured data from web pages, run checks on a schedule, and export clean CSV or JSON.</li>
+    <li><strong>Web apps &amp; internal tools</strong>TypeScript and React front ends and small back ends for dashboards and business workflows.</li>
+  </ul>
+  <p style="margin-top:14px">Have something different in mind? Send me a short description. I will tell you honestly whether I can do it and roughly how long it would take.</p>
+
+  <h2>Featured project</h2>
+  <div class="project">
+    <strong>Product Data Extractor — Competitor Price &amp; Stock Tracker</strong>
+    <p style="margin-top:8px">A published Chrome extension that extracts product data from e-commerce pages in one click and tracks price and stock changes over time.</p>
+    <img src="img/screenshot-1-popup.png" alt="Product Data Extractor popup showing product name, price, stock status and variants" loading="lazy">
+    <ul>
+      <li>Four-step extraction: Schema.org JSON-LD, Open Graph and meta tags, page microdata, then an optional AI fallback.</li>
+      <li>Background re-checks on a schedule with Chrome notifications when a price or stock status changes.</li>
+      <li>Dashboard with price history and CSV export.</li>
+      <li>Privacy-first design: no accounts, no servers, data stays in the browser, and site access is requested only per site.</li>
+    </ul>
+    <img src="img/screenshot-2-dashboard.png" alt="Dashboard listing tracked products with price history" loading="lazy">
+    <ul class="tags">
+      <li>TypeScript</li><li>React</li><li>Plasmo</li><li>Tailwind CSS</li><li>Manifest V3</li>
+    </ul>
+    <p style="margin-top:14px"><a href="https://chromewebstore.google.com/detail/mdfbpoppmnligioienpnndhegpdnmlep">View on the Chrome Web Store</a></p>
+  </div>
+
+  <h2>How we work together</h2>
+  <ul>
+    <li>Contact is by email and chat. Tell me what you want to build and what success looks like.</li>
+    <li>I reply with questions, an approach and a rough estimate before any commitment.</li>
+    <li>You get regular progress updates and working builds along the way.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:vuducthienpro@gmail.com?subject=Project%20inquiry">vuducthienpro@gmail.com</a><br>
+  <a href="https://github.com/vuducthienpro">github.com/vuducthienpro</a></p>
+
+  <footer>Based in Vietnam. Working with clients worldwide.</footer>
+</main>
+</body>
+</html>
